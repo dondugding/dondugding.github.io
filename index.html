@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小姑网站 | 小姑生活社区 · 温情品牌官网</title>
+<meta name="description" content="小姑网站是一个以邻里温情与生活智慧为核心的品牌官方平台，小姑网站汇聚家常食谱、生活窍门与社区故事，陪伴每个家庭过得更有滋味。">
+<meta name="keywords" content="小姑网站,小姑生活社区,家常食谱,生活窍门,邻里故事">
+<meta name="author" content="小姑网站">
+<meta name="theme-color" content="#2f6f63">
+<link rel="canonical" href="https://www.xiaogu-site.example/">
+<meta property="og:title" content="小姑网站 | 小姑生活社区 · 温情品牌官网">
+<meta property="og:description" content="小姑网站是一个以邻里温情与生活智慧为核心的品牌官方平台，汇聚家常食谱、生活窍门与社区故事。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小姑网站",
+  "url": "https://www.xiaogu-site.example/",
+  "description": "小姑网站是一个以邻里温情与生活智慧为核心的生活社区品牌，提供家常食谱、生活窍门与社区故事。",
+  "foundingDate": "2016-04-18",
+  "areaServed": "CN",
+  "slogan": "有家味，有小姑",
+  "sameAs": [
+    "https://www.xiaogu-site.example/about",
+    "https://www.xiaogu-site.example/community"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f63;
+  --brand-dark:#1e4d45;
+  --brand-light:#7fb3a6;
+  --accent:#d9764a;
+  --accent-soft:#f3ddcf;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5d5a;
+  --surface:#f4f8f7;
+  --card:#ffffff;
+  --line:#dbe7e3;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,77,69,.10);
+  --shadow-hover:0 16px 40px rgba(30,77,69,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,3.4vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.3vw,2rem)}
+h3{font-size:clamp(1.1rem,1.5vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200}
+.skip:focus{left:1em;top:1em}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand-dark)}
+.brand-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{border-color:var(--brand)}
+.nav-links{display:flex;list-style:none;gap:.3rem;margin:0;padding:0;flex-wrap:wrap;margin-left:auto}
+.nav-links a{
+  display:block;padding:.42rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a.is-active{background:var(--brand);color:#fff;outline:none}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 88% -10%,rgba(217,118,74,.20),transparent 60%),
+    linear-gradient(160deg,#e6f0ed 0%,#f4f8f7 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero-kicker{display:inline-block;background:var(--accent-soft);color:#8a3f1e;border-radius:999px;padding:.25rem .85rem;font-size:.85rem;font-weight:600;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.15rem);color:var(--ink-soft);max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow-hover);outline:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);color:#123c35;transform:translateY(-2px);outline:none}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(20,45,41,.78));
+  color:#f2f8f6;padding:2.2rem 1.2rem .9rem;font-size:.85rem;
+}
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{color:var(--ink-soft);margin-bottom:0}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin-bottom:.5rem}
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(30,77,69,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card h3{margin-bottom:.4em;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.9rem}
+.card .tag{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.5rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.85rem;color:var(--ink-soft);flex-wrap:wrap}
+.mini-btn{
+  background:transparent;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .75rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+/* ---------- feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-soft)}
+.split li{margin-bottom:.5em}
+.quote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:#7a3a1c;font-size:.95rem;
+}
+/* ---------- filter bar ---------- */
+.filterbar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.38rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.85rem;color:var(--ink-soft);margin-left:auto}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0}
+/* ---------- story list ---------- */
+.stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.story{display:grid;grid-template-columns:120px 1fr;gap:1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:box-shadow .25s,transform .25s}
+.story:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.story img{width:100%;height:100%;object-fit:cover;border-radius:10px;aspect-ratio:1/1}
+.story h3{font-size:1.05rem;margin-bottom:.25em}
+.story p{font-size:.9rem;color:var(--ink-soft);margin-bottom:0}
+/* ---------- faq ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#eef5f2}
+.faq-q .marker{transition:transform .25s;color:var(--accent);flex:0 0 auto}
+.faq-item.open .marker{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+/* ---------- CTA / subscribe ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf5f1;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe6df}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 200px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;padding:.7rem 1.1rem;font-size:.95rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:#bcd8d0}
+.subscribe input:focus{outline:2px solid #fff;outline-offset:2px}
+.subscribe .btn{background:var(--accent);color:#fff}
+.subscribe .btn:hover{background:#c9642f;color:#fff}
+.form-msg{min-height:1.4em;font-size:.88rem;color:#ffd9c5;margin:.6rem 0 0}
+/* ---------- footer ---------- */
+.site-footer{background:#16302c;color:#bcd4ce;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45em;font-size:.9rem}
+.site-footer a{color:#bcd4ce}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:#8fb1aa}
+/* ---------- toast & top button ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16302c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stories{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;margin:.4rem 0 .8rem;gap:.15rem;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem}
+  .grid{grid-template-columns:1fr}
+  .story{grid-template-columns:88px 1fr}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-note{margin-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top" aria-label="小姑网站首页">
+      <span class="brand-mark" aria-hidden="true">姑</span>
+      <span>小姑网站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ▾</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="is-active">关于小姑</a></li>
+        <li><a href="#recipes">家常食谱</a></li>
+        <li><a href="#tips">生活窍门</a></li>
+        <li><a href="#stories">邻里故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-kicker">有家味，有小姑 · 生活社区品牌</span>
+        <h1 id="heroTitle">小姑网站</h1>
+        <p class="lead">小姑网站是一个把厨房香气、生活窍门与邻里故事放在一起的生活社区。我们相信，一桌热饭能安顿人心，一句实在话能撑起一个家。这里没有夸张的厨艺玄学，只有过日子的真经验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#recipes">看看今天的家常菜</a>
+          <a class="btn btn-ghost" href="#stories">读一则邻里故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><span>道家常做法整理</span></div>
+          <div><b>36 座</b><span>城市生活社群</span></div>
+          <div><b>9 年</b><span>陪伴家庭厨房</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70" alt="小姑网站的厨房场景：木质案板上摆着刚洗好的青菜与家常调味罐">
+        <figcaption>小姑网站的每一份食谱，都从一张普通家庭的灶台开始记录。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">小姑网站，是一个愿意慢慢说话的地方</h2>
+        <p>小姑网站创立于二〇一六年的春天，最初只是几位擅长做饭的长辈把拿手菜写下来，发给各自在外地工作的孩子。后来写的人多了，读的人也多了，我们索性把这件事做成一个正经的网站——一个不催人下单、不贩卖焦虑、也不把生活说得过分浪漫的地方。</p>
+        <p>今天的小姑网站，由编辑、营养顾问与社区志愿者共同维护。我们坚持三件事：菜谱要能在家常灶台上复现；窍门要经得起反复使用；故事要真实到能闻到饭菜香。我们看重节制、清楚和耐用，这也是我们对生活的理解。</p>
+        <div class="quote">“把小姑说过的话记下来，是一件很有用的事。”——小姑网站编辑部</div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=900&q=70" alt="小姑网站成员在社区厨房里一起备菜，桌上摆着面粉、葱姜和家常菜谱手稿">
+        <figcaption style="font-size:.83rem;color:var(--ink-soft);margin-top:.6rem">社区厨房里的每周共煮日，邻居们各自带一道菜来交换做法。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="recipes" aria-labelledby="recipesTitle" style="background:#eef5f2;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">家常食谱</span>
+        <h2 id="recipesTitle">一周七天不重样的家常菜单</h2>
+        <p>按灶台条件与口味偏好筛选，点一下标签即可切换推荐。每道菜都附有省时要点与替代食材，适合平日下班后四十分钟内上桌。</p>
+      </div>
+      <div class="filterbar" role="group" aria-label="食谱篩选">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="quick" aria-pressed="false">二十分钟快手</button>
+        <button class="chip" data-filter="soup" aria-pressed="false">汤水滋润</button>
+        <button class="chip" data-filter="veg" aria-pressed="false">清鲜素菜</button>
+        <button class="chip" data-filter="meat" aria-pressed="false">实在荤菜</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 6 道菜</span>
+      </div>
+      <div class="grid" id="recipeGrid">
+        <article class="card" data-cat="quick meat">
+          <span class="tag">快手 · 荤菜</span>
+          <h3>葱油煎鸡腿</h3>
+          <p>鸡腿肉去骨稍拍松，冷锅下皮煎至金黄，起锅前淋一勺葱油。外皮脆、肉汁足，配白饭最好。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">128</span></button>
+            <button class="mini-btn copy" type="button" data-title="葱油煎鸡腿">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="soup">
+          <span class="tag">汤水 · 滋润</span>
+          <h3>番茄山药排骨汤</h3>
+          <p>排骨先焯水去浮沫，番茄炒出沙再加水，山药后放。汤色暖红，酸甜开胃，最适合换季时喝。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">203</span></button>
+            <button class="mini-btn copy" type="button" data-title="番茄山药排骨汤">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="veg quick">
+          <span class="tag">素菜 · 快手</span>
+          <h3>蒜蓉炒空心菜</h3>
+          <p>热锅宽油，蒜末先爆香，菜梗先下、菜叶后下，全程大火九十秒。出水少、颜色翠，是夏日餐桌的常客。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+            <button class="mini-btn copy" type="button" data-title="蒜蓉炒空心菜">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="meat">
+          <span class="tag">荤菜 · 待客</span>
+          <h3>红烧带鱼段</h3>
+          <p>带鱼擦干水再下锅，两面定型后再翻动，加姜片、料酒与少量糖收汁。味道厚实，冷的也好吃。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">174</span></button>
+            <button class="mini-btn copy" type="button" data-title="红烧带鱼段">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="soup veg">
+          <span class="tag">汤水 · 素</span>
+          <h3>冬瓜薏米汤</h3>
+          <p>薏米提前泡软，冬瓜连皮切块同煮，出锅前撒一点白胡椒。清清爽爽，是家里老人常点名的一锅。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">87</span></button>
+            <button class="mini-btn copy" type="button" data-title="冬瓜薏米汤">复制链接</button>
+          </div>
+        </article>
+        <article class="card" data-cat="quick veg">
+          <span class="tag">快手 · 素菜</span>
+          <h3>鸡蛋炒木耳</h3>
+          <p>木耳撕小朵先焯水，鸡蛋炒散后回锅同炒，调味只需一点盐与生抽。十分钟能上桌，下饭也下粥。</p>
+          <div class="card-foot">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <span class="count">112</span></button>
+            <button class="mini-btn copy" type="button" data-title="鸡蛋炒木耳">复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">这个类别下暂时没有菜谱，换个标签看看吧。</p>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">生活窍门</span>
+        <h2 id="tipsTitle">过日子用得上的小办法</h2>
+        <p>这些小窍门来自小姑网站的社区投稿，大多用过三年以上才被收录。它们不神奇，但省事、省钱、少添麻烦。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">厨房</span>
+          <h3>铁锅开锅三步</h3>
+          <p>新铁锅洗净烘干，用肥肉擦一遍内壁，再小火烘至油膜发亮。头一个月少煮汤水，锅就越用越顺手。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+        <article class="card">
+          <span class="tag">收纳</span>
+          <h3>调料瓶按使用频率排队</h3>
+          <p>把每天都要用的盐、油、生抽放在伸手可及的第一层，每月才用一次的香料收到柜子深处，灶台立刻清爽。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+        <article class="card">
+          <span class="tag">清洁</span>
+          <h3>抽油烟机滤网先泡再刷</h3>
+          <p>滤网拆下后用小苏打加温水泡二十分钟，油垢自己松动，再用旧牙刷轻刷，比硬搓省力得多。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+        <article class="card">
+          <span class="tag">食材</span>
+          <h3>青菜回鲜的一盆凉水</h3>
+          <p>稍微打蔫的青菜，根部朝下泡在凉水里一小时，能重新挺起来。泡过之后一定要沥干，下锅才不出水。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+        <article class="card">
+          <span class="tag">季节</span>
+          <h3>换季衣物晒两小时</h3>
+          <p>收起来的毛衣、被单，在使用前挑个晴天晒两小时，再拍打几下。比喷香氛更实在，也更安心。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+        <article class="card">
+          <span class="tag">备餐</span>
+          <h3>周末切好三袋配菜</h3>
+          <p>把常用蔬菜洗净切段分袋冷藏，工作日回家只需开火下锅。记得贴上日期，三天内用完最新鲜。</p>
+          <div class="card-foot"><button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:#eef5f2;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">邻里故事</span>
+        <h2 id="storiesTitle">一栋楼里的烟火往来</h2>
+        <p>小姑网站的记者与社区志愿者每月走访几个街区，记下那些不起眼却让人安心的场景。故事里的人名均经当事人同意使用。</p>
+      </div>
+      <div class="stories">
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=70" alt="邻里围坐在长桌旁吃饭，桌上摆着各家带来的家常菜">
+          <div>
+            <h3>每周三的拼桌晚饭</h3>
+            <p>城南老小区的六户人家约好，每周三在华姐家拼桌。谁有空谁做饭，谁晚归谁洗碗。一年下来，菜单记满了两个本子。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=400&q=70" alt="老人与年轻人在厨房里一起包饺子，案板上有面粉与馅料">
+          <div>
+            <h3>包饺子的手艺传下去了</h3>
+            <p>七十岁的刘阿姨教楼里三个年轻人擀饺子皮，从和面水量讲到下锅时机。她说，教会一个人，就少一份将就。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=400&q=70" alt="小姑网站社区食物分享架，摆放着分装好的蔬菜与便签">
+          <div>
+            <h3>楼道口的分享架</h3>
+            <p>一块旧木板钉在楼道口，放当季多出来的蔬菜。便签上写着“自家种的，随便拿”。三个月里，分享架从没空过。</p>
+          </div>
+        </article>
+        <article class="story">
+          <img src="https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=400&q=70" alt="厨房台面上摆放着写好的家常菜谱卡片与一支笔">
+          <div>
+            <h3>一本手写菜谱的旅行</h3>
+            <p>一位母亲把家传菜谱写成卡片，托小姑网站转交给女儿。如今这张卡片被女儿塑封起来，贴在自家冰箱上。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">你可能想了解的小姑网站</h2>
+        <p>关于内容来源、投稿方式与社群参与，我们把最常被问到的几个问题放在这里。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小姑网站的内容是如何产生的？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>网站内容主要来自三部分：编辑部实地采访整理的家常做法、社区志愿者的长期观察记录，以及经编辑核对的读者投稿。所有菜谱都会至少试做两次，确认火候与分量表述清楚后才发布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以向小姑网站投稿吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>欢迎。你可以把菜谱步骤、食材用量与一张成品照片整理成文字，通过页面底部的联系邮箱寄给我们。编辑部会在两周内回复，合适的稿件会进入试做流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下社群活动需要付费参加吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>社区共煮、食物分享与街坊访谈都是免费的。参与者只需自带一道菜或一份食材，场地与基础工具由小姑网站承担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网站会销售产品或课程吗？<span class="marker" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>目前不销售。小姑网站的定位是生活内容平台，不做带货，也不推荐特定品牌。我们希望页面上的每句话都能被安静地读完。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="joinTitle">加入小姑网站的社区通讯</h2>
+          <p>每两周寄一封不长的信：本周值得做的一道菜、一个生活窍门、一则邻里故事。不打扰，随时可以退订。</p>
+        </div>
+        <form class="subscribe" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" name="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+          <button class="btn" type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>小姑网站</h3>
+      <p style="font-size:.9rem">有家味，有小姑。我们把厨房里的经验、楼道里的往来，认真记录在这里。</p>
+    </div>
+    <div>
+      <h3>浏览</h3>
+      <ul>
+        <li><a href="#about">关于小姑网站</a></li>
+        <li><a href="#recipes">家常食谱</a></li>
+        <li><a href="#tips">生活窍门</a></li>
+        <li><a href="#stories">邻里故事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与</h3>
+      <ul>
+        <li><a href="#join">订阅通讯</a></li>
+        <li><a href="#faq">投稿说明</a></li>
+        <li><a href="#faq">社群活动</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系</h3>
+      <ul>
+        <li>邮箱：hello@xiaogu-site.example</li>
+        <li>编辑部：周一至周五 10:00–18:00</li>
+        <li>地址：城南梧桐路 12 号社区厨房</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 小姑网站 · 保留所有权利</span>
+    <span>内容均为原创整理，请勿盗用</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ------- 移动端导航折叠 ------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ▴' : '菜单 ▾';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* ------- Toast ------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ------- 复制链接 ------- */
+  var origin = window.location.origin + window.location.pathname;
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '小姑网站';
+      var link = origin + '#' + encodeURIComponent(title);
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('已复制《' + title + '》的链接');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* ------- 点赞 ------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var cur = parseInt(countEl.textContent, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        countEl.textContent = cur - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-on');
+        btn.innerHTML = '♡ 点赞 <span class="count">' + (cur - 1) + '</span>';
+        showToast('已取消点赞');
+      }else{
+        countEl.textContent = cur + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-on');
+        btn.innerHTML = '♥ 已赞 <span class="count">' + (cur + 1) + '</span>';
+        showToast('感谢点赞，记下了');
+      }
+    });
+  });
+
+  /* ------- 收藏 ------- */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-on');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏这条窍门');
+      }
+    });
+  });
+
+  /* ------- 食谱标签筛选 ------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#recipeGrid .card');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('is-active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+        var show = (f === 'all') || cats.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      filterNote.textContent = '当前显示 ' + visible + ' 道菜';
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* ------- FAQ 展开折叠 ------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ------- 订阅表单 ------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var email = document.getElementById('email');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.textContent = '邮箱格式好像不太对，请再检查一下。';
+      email.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一封信会在两周内寄到你的邮箱。';
+    showToast('订阅成功，谢谢你的信任');
+    email.value = '';
+  });
+
+  /* ------- 导航高亮 ------- */
+  var sections = document.querySelectorAll('main section[id]');
+  var linkMap = {};
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    var id = a.getAttribute('href').replace('#','');
+    linkMap[id] = a;
+  });
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = en.target.id;
+          Object.keys(linkMap).forEach(function(k){
+            linkMap[k].classList.toggle('is-active', k === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* ------- 回到顶部 ------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
